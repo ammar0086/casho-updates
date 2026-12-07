@@ -1,7 +1,7 @@
 {
-    "version":  "1.2.2",
-    "url":  "https://github.com/ammar0086/casho-updates/releases/download/v1.2.2/CASHO-Setup-1.2.2.exe",
-    "sha256":  "062AA41B0EC4FD243E75CC2AACDB5420FF8DB00C8CEAC1F96CBD94A2E00A030C",
+    "version":  "1.2.3",
+    "url":  "https://github.com/ammar0086/casho-updates/releases/download/v1.2.3/CASHO-Setup-1.2.3.exe",
+    "sha256":  "99BF34768EA96912987E0A5F6E90654EB1C68382551A5DABA9B3AA9AAE94BA06",
     "notes":  "• تحسينات وإصلاحات عامة",
     "mandatory":  false,
     "date":  "2026-12-07"
