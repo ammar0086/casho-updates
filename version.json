@@ -1,8 +1,8 @@
 {
-  "version": "1.2.0",
-  "url": "x",
-  "sha256": "",
-  "notes": "",
-  "mandatory": false,
-  "date": "2026-12-07"
+    "version":  "1.2.1",
+    "url":  "https://github.com/ammar0086/casho-updates/releases/download/v1.2.1/CASHO-Setup-1.2.1.exe",
+    "sha256":  "94A3CFB56FF5F114E8C04667CA4C09C1000CFA41E89C5E6887E0D447F32711E0",
+    "notes":  "• تجربة التحديث التلقائي عبر الإنترنت\n• إصلاح اختصارات قائمة ابدأ في المثبّت",
+    "mandatory":  false,
+    "date":  "2026-12-07"
 }
