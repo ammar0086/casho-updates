@@ -1,8 +1,11 @@
 {
-    "version":  "1.2.4",
-    "url":  "https://github.com/ammar0086/casho-updates/releases/download/v1.2.4/CASHO-Setup-1.2.4.exe",
-    "sha256":  "E423D382ED277750B09CFD67651702A4F724DE82713AD8E61CECFD62DE25DC7D",
-    "notes":  "• النسخة الاحتياطية تشمل إعدادات البرنامج (بيانات المحل والطباعة)\n• استعادة أكثر أماناً للنسخ الاحتياطية\n• زر جديد: تصدير الديون إلى Excel",
+    "version":  "1.2.5",
+    "url":  "https://github.com/ammar0086/casho-updates/releases/download/v1.2.5/CASHO-Update-1.2.5.exe",
+    "sha256":  "869D217D2A8FD70A4246D5C99860D358F63F2BFC59DC68AC75AC667D12DD937B",
+    "runtime":  "8.0.34",
+    "fullUrl":  "https://github.com/ammar0086/casho-updates/releases/download/v1.2.5/CASHO-Setup-1.2.5.exe",
+    "fullSha256":  "37EF5FCB55951CF39F1F03A10984F7E332180380388B61BE8E692A7F8DFC2662",
+    "notes":  "• تحديثات أسرع: حجم التحديث صار بضعة ميغابايت بدل 50",
     "mandatory":  false,
-    "date":  "2026-12-07"
+    "date":  "2026-12-10"
 }
