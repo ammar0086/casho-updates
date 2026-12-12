@@ -1,11 +1,11 @@
 {
-    "version":  "1.2.6",
-    "url":  "https://github.com/ammar0086/casho-updates/releases/download/v1.2.6/CASHO-Update-1.2.6.exe",
-    "sha256":  "20395F73588EBE1B964DE6BF4C8E7FCB3B0321028F38E6A8AC30DFC71BE72044",
+    "version":  "1.3.0",
+    "url":  "https://github.com/ammar0086/casho-updates/releases/download/v1.3.0/CASHO-Update-1.3.0.exe",
+    "sha256":  "79C69F329739024F605AD4C5361DF4CF99B9D6C0275C50E8DF7733DE2B9CD88C",
     "runtime":  "8.0.34",
-    "fullUrl":  "https://github.com/ammar0086/casho-updates/releases/download/v1.2.6/CASHO-Setup-1.2.6.exe",
-    "fullSha256":  "53D86C7BA1A7CFDADE39CA8AD09F59CD887D1CA305A6E78A3119D4A4A031F17D",
-    "notes":  "• نسخة احتياطية تلقائية عند كل إغلاق للبرنامج (وليس فقط بعد 4 ساعات)\n• تنبيه إذا كان قرص النسخ الاحتياطي المحدد غير متاح",
+    "fullUrl":  "https://github.com/ammar0086/casho-updates/releases/download/v1.3.0/CASHO-Setup-1.3.0.exe",
+    "fullSha256":  "7F61792DDC2611F0AEB8A38822322F4FB40FE957ABE2C660F9205723F052A623",
+    "notes":  "• أسعار الجملة والموزّع: لكل منتج 3 أسعار، ولكل زبون سعره\n• الدفع بالدولار أو بالعملتين مع سعر صرف يُعدَّل من شاشة البيع\n• الفاتورة والصندوق يوضّحان الدولار والدينار",
     "mandatory":  false,
     "date":  "2026-12-12"
 }
