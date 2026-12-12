@@ -1,11 +1,11 @@
 {
-    "version":  "1.3.0",
-    "url":  "https://github.com/ammar0086/casho-updates/releases/download/v1.3.0/CASHO-Update-1.3.0.exe",
-    "sha256":  "79C69F329739024F605AD4C5361DF4CF99B9D6C0275C50E8DF7733DE2B9CD88C",
+    "version":  "1.4.0",
+    "url":  "https://github.com/ammar0086/casho-updates/releases/download/v1.4.0/CASHO-Update-1.4.0.exe",
+    "sha256":  "AA73432516A32CF18B1729BC3C236A8E39A3E56384E37B6CFBED7554FF50BC2F",
     "runtime":  "8.0.34",
-    "fullUrl":  "https://github.com/ammar0086/casho-updates/releases/download/v1.3.0/CASHO-Setup-1.3.0.exe",
-    "fullSha256":  "7F61792DDC2611F0AEB8A38822322F4FB40FE957ABE2C660F9205723F052A623",
-    "notes":  "• أسعار الجملة والموزّع: لكل منتج 3 أسعار، ولكل زبون سعره\n• الدفع بالدولار أو بالعملتين مع سعر صرف يُعدَّل من شاشة البيع\n• الفاتورة والصندوق يوضّحان الدولار والدينار",
+    "fullUrl":  "https://github.com/ammar0086/casho-updates/releases/download/v1.4.0/CASHO-Setup-1.4.0.exe",
+    "fullSha256":  "26B9A3707062B2A4F704B0877DF7D914D3423FD2ECFD4B8ED77C336660DFF55F",
+    "notes":  "• إرسال الفاتورة ووصل التسديد عبر الواتساب بضغطة زر (F7 لآخر فاتورة)\n• تذكير الزبائن بديونهم عبر الواتساب، فرديًا أو للكل\n• نسخة احتياطية سحابية تلقائية إلى Google Drive أو OneDrive أو Dropbox",
     "mandatory":  false,
     "date":  "2026-12-12"
 }
