@@ -1,11 +1,11 @@
 {
-    "version":  "1.5.1",
-    "url":  "https://github.com/ammar0086/casho-updates/releases/download/v1.5.1/CASHO-Update-1.5.1.exe",
-    "sha256":  "44913BA7D6261809C7B91BFA904503AB7F49A76CD0F30C71EBC1D9ADFA4F97C7",
+    "version":  "1.6.0",
+    "url":  "https://github.com/ammar0086/casho-updates/releases/download/v1.6.0/CASHO-Update-1.6.0.exe",
+    "sha256":  "0182C8060C5443CED9207FBA093B70041E605EB3C8CE1AEAFC7FD754BE722833",
     "runtime":  "8.0.34",
-    "fullUrl":  "https://github.com/ammar0086/casho-updates/releases/download/v1.5.1/CASHO-Setup-1.5.1.exe",
-    "fullSha256":  "B1BB97AFC3FBE795B3981887B8938C5001A473B4E76D8297528754AAE5F13CE2",
-    "notes":  "• إرسال طلبية المورد بالواتساب: تختار الشركة من القائمة ورقمها ينكتب وحده\n• إضافة منتج جديد مباشرة من فاتورة الشراء (زر ＋ منتج جديد)\n• النوافذ الكبيرة تصغر وحدها لحد الشاشة حتى تبين أزرار الإغلاق والتصغير\n• تحسينات بسيطة بالعرض",
+    "fullUrl":  "https://github.com/ammar0086/casho-updates/releases/download/v1.6.0/CASHO-Setup-1.6.0.exe",
+    "fullSha256":  "04C95EDA30AC2B6F6C528F94E2870278D4146B56A9513652388A34DBB22B6918",
+    "notes":  "• استيراد ديون الزبائن من برنامج ثاني (ملف Excel أو CSV) من صفحة الديون والعملاء\n• استيراد المنتجات صار يقبل ملفات Excel مباشرة\n• تراجع عن آخر استيراد (ديون أو منتجات)\n• البرنامج ما يتسكّر عند خطأ ما متوقع، وتكدر تدز تقرير الخطأ لنسق بالواتساب\n• المرتجع صار بالدينار الكامل، ويطابق قيمة الفاتورة بالضبط\n• ترتيب أزرار صفحة الديون",
     "mandatory":  false,
-    "date":  "2026-12-16"
+    "date":  "2026-12-17"
 }
